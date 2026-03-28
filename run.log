@@ -1,0 +1,17 @@
+2026-03-28 23:30:17,112 - INFO - Job started
+2026-03-28 23:30:17,127 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 23:30:17,165 - ERROR - Error: Error loading data: Missing required column: close
+2026-03-28 23:30:33,919 - INFO - Job started
+2026-03-28 23:30:33,920 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 23:30:33,948 - INFO - Data loaded: 10000 rows
+2026-03-28 23:30:33,952 - INFO - Rolling mean computed
+2026-03-28 23:30:33,953 - INFO - Signals generated
+2026-03-28 23:30:33,954 - INFO - Metrics computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.0), 'latency_ms': 35, 'seed': 42, 'status': 'success'}
+2026-03-28 23:30:33,955 - INFO - Job completed successfully
+2026-03-28 23:31:00,196 - INFO - Job started
+2026-03-28 23:31:00,197 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 23:31:00,217 - INFO - Data loaded: 10000 rows
+2026-03-28 23:31:00,220 - INFO - Rolling mean computed
+2026-03-28 23:31:00,222 - INFO - Signals generated
+2026-03-28 23:31:00,223 - INFO - Metrics computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.0, 'latency_ms': 26, 'seed': 42, 'status': 'success'}
+2026-03-28 23:31:00,224 - INFO - Job completed successfully
